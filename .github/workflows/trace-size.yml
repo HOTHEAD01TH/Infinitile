@@ -28,7 +28,10 @@ jobs:
           const path = require("node:path");
 
           const MEDIA = /\.(mp4|webm|mov|m4v|png|jpe?g|webp|gif|avif|bmp)$/i;
-          const inDeps = (p) => p.includes(`${path.sep}node_modules${path.sep}`) || p.includes(`${path.sep}.next${path.sep}`);
+          // public/thumbs are small previews the app serves itself; only the big
+          // collection folders must stay out of the function.
+          const inDeps = (p) =>
+            ["node_modules", ".next", "public"].some((dir) => p.includes(`${path.sep}${dir}${path.sep}`));
           const ROUTES = [["api", "img", "[id]"], ["api", "online"], ["api", "online", "file"]];
           const LIMIT = 3000 * 1024 * 1024; // stay well under Vercel's 5 GB
           const report = [];
