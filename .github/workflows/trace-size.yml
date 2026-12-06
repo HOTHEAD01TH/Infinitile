@@ -33,7 +33,11 @@ jobs:
             .filter((p) => fs.existsSync(p))
             .map((p) => [fs.statSync(p).size, p]);
           const total = rows.reduce((sum, [size]) => sum + size, 0);
-          const media = rows.filter(([, p]) => /\.(mp4|webm|mov|m4v|png|jpe?g|webp|gif|avif|bmp)$/i.test(p));
+          const inDeps = (p) =>
+            p.includes(`${path.sep}node_modules${path.sep}`) || p.includes(`${path.sep}.next${path.sep}`);
+          const media = rows.filter(
+            ([, p]) => !inDeps(p) && /\.(mp4|webm|mov|m4v|png|jpe?g|webp|gif|avif|bmp)$/i.test(p),
+          );
           const git = rows.filter(([, p]) => p.includes(`${path.sep}.git${path.sep}`));
           console.log(`traced files: ${rows.length}`);
           console.log(`payload: ${(total / 1024 / 1024).toFixed(0)} MB`);
