@@ -15,12 +15,15 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
-      - name: Configure
-        run: sudo apt-get update && sudo apt-get install libimage-exiftool-perl
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Build
         run: |
-          ./.github/docgen.py
+          chmod +x ./.github/docgen.py
+          python3 ./.github/docgen.py
       - name: Commit
         env:
           GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
