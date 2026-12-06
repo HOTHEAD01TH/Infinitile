@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
       - run: npm ci
       - run: npm run build
@@ -30,10 +30,23 @@ jobs:
           const MEDIA = /\.(mp4|webm|mov|m4v|png|jpe?g|webp|gif|avif|bmp)$/i;
           // public/thumbs are small previews the app serves itself; only the big
           // collection folders must stay out of the function.
-          const inDeps = (p) =>
-            ["node_modules", ".next", "public"].some((dir) => p.includes(`${path.sep}${dir}${path.sep}`));
+          const COLLECTIONS = new Set(
+            fs
+              .readdirSync(".", { withFileTypes: true })
+              .filter((e) => e.isDirectory() && !e.name.startsWith("."))
+              .map((e) => e.name)
+              .filter((name) => !["app", "components", "lib", "scripts", "public", "node_modules"].includes(name))
+              .filter((name) => {
+                try {
+                  return fs.readdirSync(name).some((f) => MEDIA.test(f));
+                } catch {
+                  return false;
+                }
+              }),
+          );
+          const inCollection = (p) => p.split(path.sep).some((seg) => COLLECTIONS.has(seg));
           const ROUTES = [["api", "img", "[id]"], ["api", "online"], ["api", "online", "file"]];
-          const LIMIT = 3000 * 1024 * 1024; // stay well under Vercel's 5 GB
+          const LIMIT = 512 * 1024 * 1024; // the function is ~64 MB; 6.4 GB when broken
           const report = [];
           let bad = false;
 
@@ -50,7 +63,7 @@ jobs:
               .filter((p) => fs.existsSync(p))
               .map((p) => [fs.statSync(p).size, p]);
             const total = rows.reduce((sum, [size]) => sum + size, 0);
-            const media = rows.filter(([, p]) => !inDeps(p) && MEDIA.test(p));
+            const media = rows.filter(([, p]) => inCollection(p));
             const git = rows.filter(([, p]) => p.split(path.sep).includes(".git"));
             const flag = media.length || git.length || total > LIMIT ? "FAIL" : "OK";
             if (flag === "FAIL") bad = true;
