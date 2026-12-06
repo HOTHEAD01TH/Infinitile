@@ -21,33 +21,48 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - name: Check traced payload of the image function
+      - name: Check traced payload of the serverless functions
         run: |
           node - <<'JS'
           const fs = require("node:fs");
           const path = require("node:path");
-          const base = path.join(".next", "server", "app", "api", "img", "[id]");
-          const trace = JSON.parse(fs.readFileSync(path.join(base, "route.js.nft.json"), "utf8"));
-          const rows = trace.files
-            .map((f) => path.join(base, f))
-            .filter((p) => fs.existsSync(p))
-            .map((p) => [fs.statSync(p).size, p]);
-          const total = rows.reduce((sum, [size]) => sum + size, 0);
-          const inDeps = (p) =>
-            p.includes(`${path.sep}node_modules${path.sep}`) || p.includes(`${path.sep}.next${path.sep}`);
-          const media = rows.filter(
-            ([, p]) => !inDeps(p) && /\.(mp4|webm|mov|m4v|png|jpe?g|webp|gif|avif|bmp)$/i.test(p),
-          );
-          const git = rows.filter(([, p]) => p.includes(`${path.sep}.git${path.sep}`));
-          console.log(`traced files: ${rows.length}`);
-          console.log(`payload: ${(total / 1024 / 1024).toFixed(0)} MB`);
-          console.log(`media files: ${media.length}, .git entries: ${git.length}`);
-          for (const [size, p] of rows.sort((a, b) => b[0] - a[0]).slice(0, 5)) {
-            console.log(`  ${(size / 1024 / 1024).toFixed(1)} MB  ${p}`);
+
+          const MEDIA = /\.(mp4|webm|mov|m4v|png|jpe?g|webp|gif|avif|bmp)$/i;
+          const inDeps = (p) => p.includes(`${path.sep}node_modules${path.sep}`) || p.includes(`${path.sep}.next${path.sep}`);
+          const ROUTES = [["api", "img", "[id]"], ["api", "online"], ["api", "online", "file"]];
+          const LIMIT = 3000 * 1024 * 1024; // stay well under Vercel's 5 GB
+          const report = [];
+          let bad = false;
+
+          for (const parts of ROUTES) {
+            const name = "/" + parts.join("/");
+            const base = path.join(".next", "server", "app", ...parts);
+            const traceFile = path.join(base, "route.js.nft.json");
+            if (!fs.existsSync(traceFile)) {
+              report.push(`${name}: no trace file (skipped)`);
+              continue;
+            }
+            const rows = JSON.parse(fs.readFileSync(traceFile, "utf8")).files
+              .map((f) => path.join(base, f))
+              .filter((p) => fs.existsSync(p))
+              .map((p) => [fs.statSync(p).size, p]);
+            const total = rows.reduce((sum, [size]) => sum + size, 0);
+            const media = rows.filter(([, p]) => !inDeps(p) && MEDIA.test(p));
+            const git = rows.filter(([, p]) => p.split(path.sep).includes(".git"));
+            const flag = media.length || git.length || total > LIMIT ? "FAIL" : "OK";
+            if (flag === "FAIL") bad = true;
+            report.push(
+              `${flag} ${name} ${(total / 1048576).toFixed(0)}MB files=${rows.length} media=${media.length} git=${git.length} biggest=${path.basename(
+                rows.sort((a, b) => b[0] - a[0])[0]?.[1] ?? "none",
+              )}`,
+            );
           }
-          const LIMIT_BYTES = 3000 * 1024 * 1024; // stay well under Vercel's 5 GB
-          if (media.length || git.length || total > LIMIT_BYTES) {
-            console.error("::error::Wallpaper media or .git leaked into the serverless function");
+
+          for (const line of report) console.log(line);
+          const summary = report.join(" | ");
+          if (bad) {
+            console.error(`::error title=Function trace too large::${summary}`);
             process.exit(1);
           }
+          console.log(`::notice title=Function trace ok::${summary}`);
           JS
