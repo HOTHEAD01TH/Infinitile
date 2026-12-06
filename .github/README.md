@@ -8,357 +8,171 @@ from each category are chosen.
 
 Categorized wallpaper showcase. two pictures per category.
 
-## decay
+## abstract
 
-<a href="../decay/a_car_on_fire_at_night.jpg"><img alt="a_car_on_fire_at_night" src="../decay/a_car_on_fire_at_night.jpg" loading="lazy"></a><br/><br/>
+<a href="../abstract/a_white_line_drawing_of_a_group_of_trees.jpg"><img alt="a_white_line_drawing_of_a_group_of_trees" src="../abstract/a_white_line_drawing_of_a_group_of_trees.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../decay/a_plane_on_the_ground.jpg"><img alt="a_plane_on_the_ground" src="../decay/a_plane_on_the_ground.jpg" loading="lazy"></a><br/><br/>
+<a href="../abstract/a_statue_of_a_woman_with_wings_and_a_plant.png"><img alt="a_statue_of_a_woman_with_wings_and_a_plant" src="../abstract/a_statue_of_a_woman_with_wings_and_a_plant.png" loading="lazy"></a><br/><br/>
 
-[Browse](../decay/README.md)
-
-## lightbulb
-
-<a href="../lightbulb/a_person_holding_a_jar_with_lights.jpg"><img alt="a_person_holding_a_jar_with_lights" src="../lightbulb/a_person_holding_a_jar_with_lights.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../lightbulb/a_group_of_light_bulbs.jpg"><img alt="a_group_of_light_bulbs" src="../lightbulb/a_group_of_light_bulbs.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../lightbulb/README.md)
+[Browse](../abstract/README.md)
 
 ## aerial
 
-<a href="../aerial/a_beach_with_waves_crashing_on_the_shore.jpg"><img alt="a_beach_with_waves_crashing_on_the_shore" src="../aerial/a_beach_with_waves_crashing_on_the_shore.jpg" loading="lazy"></a><br/><br/>
+<a href="../aerial/a_snowy_forest_with_trees.jpg"><img alt="a_snowy_forest_with_trees" src="../aerial/a_snowy_forest_with_trees.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../aerial/a_aerial_view_of_a_snowy_mountain_range_01.jpg"><img alt="a_aerial_view_of_a_snowy_mountain_range_01" src="../aerial/a_aerial_view_of_a_snowy_mountain_range_01.jpg" loading="lazy"></a><br/><br/>
+<a href="../aerial/a_close_up_of_a_rock.jpg"><img alt="a_close_up_of_a_rock" src="../aerial/a_close_up_of_a_rock.jpg" loading="lazy"></a><br/><br/>
 
 [Browse](../aerial/README.md)
 
-## logo
-
-<a href="../logo/a_cartoon_of_a_woman_in_a_maid_outfit.png"><img alt="a_cartoon_of_a_woman_in_a_maid_outfit" src="../logo/a_cartoon_of_a_woman_in_a_maid_outfit.png" loading="lazy"></a><br/><br/>
-
-<a href="../logo/a_black_and_white_circular_design.png"><img alt="a_black_and_white_circular_design" src="../logo/a_black_and_white_circular_design.png" loading="lazy"></a><br/><br/>
-
-[Browse](../logo/README.md)
-
-## fogsmoke
-
-<a href="../fogsmoke/Bixby_Creek_Bridge_over_a_cliff.jpg"><img alt="Bixby_Creek_Bridge_over_a_cliff" src="../fogsmoke/Bixby_Creek_Bridge_over_a_cliff.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../fogsmoke/a_group_of_trees_in_the_fog_02.jpg"><img alt="a_group_of_trees_in_the_fog_02" src="../fogsmoke/a_group_of_trees_in_the_fog_02.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../fogsmoke/README.md)
-
-## minimal
-
-<a href="../minimal/a_landscape_of_mountains_with_a_pink_and_blue_sky.png"><img alt="a_landscape_of_mountains_with_a_pink_and_blue_sky" src="../minimal/a_landscape_of_mountains_with_a_pink_and_blue_sky.png" loading="lazy"></a><br/><br/>
-
-<a href="../minimal/a_landscape_of_mountains_and_a_sunset_02.png"><img alt="a_landscape_of_mountains_and_a_sunset_02" src="../minimal/a_landscape_of_mountains_and_a_sunset_02.png" loading="lazy"></a><br/><br/>
-
-[Browse](../minimal/README.md)
-
-## pixel
-
-<a href="../pixel/a_video_game_screen_with_trees_and_bushes.jpg"><img alt="a_video_game_screen_with_trees_and_bushes" src="../pixel/a_video_game_screen_with_trees_and_bushes.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../pixel/a_pixel_art_of_a_person_walking_by_a_building.jpg"><img alt="a_pixel_art_of_a_person_walking_by_a_building" src="../pixel/a_pixel_art_of_a_person_walking_by_a_building.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../pixel/README.md)
-
-## radium
-
-<a href="../radium/a_black_background_with_green_and_blue_squares.jpg"><img alt="a_black_background_with_green_and_blue_squares" src="../radium/a_black_background_with_green_and_blue_squares.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../radium/a_drawing_of_an_astronaut_in_space.png"><img alt="a_drawing_of_an_astronaut_in_space" src="../radium/a_drawing_of_an_astronaut_in_space.png" loading="lazy"></a><br/><br/>
-
-[Browse](../radium/README.md)
-
-## cherry
-
-<a href="../cherry/a_branch_with_white_flowers.png"><img alt="a_branch_with_white_flowers" src="../cherry/a_branch_with_white_flowers.png" loading="lazy"></a><br/><br/>
-
-<a href="../cherry/a_branch_with_pink_flowers_01.jpg"><img alt="a_branch_with_pink_flowers_01" src="../cherry/a_branch_with_pink_flowers_01.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../cherry/README.md)
-
-## nature
-
-<a href="../nature/a_wooden_stairs_in_a_forest.jpg"><img alt="a_wooden_stairs_in_a_forest" src="../nature/a_wooden_stairs_in_a_forest.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../nature/a_rocky_beach_with_water_in_the_background.jpg"><img alt="a_rocky_beach_with_water_in_the_background" src="../nature/a_rocky_beach_with_water_in_the_background.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../nature/README.md)
-
 ## animated
 
-<a href="../animated/sailor-moon-window.gif"><img alt="sailor-moon-window" src="../animated/sailor-moon-window.gif" loading="lazy"></a><br/><br/>
+<a href="../animated/yor-forger-bloody-needles-spy-x-family-moewalls-com.mp4"><img alt="yor-forger-bloody-needles-spy-x-family-moewalls-com" src="../public/thumbs/81.webp" loading="lazy"><br/><sub>▶ video</sub></a><br/><br/>
 
-<a href="../animated/box.gif"><img alt="box" src="../animated/box.gif" loading="lazy"></a><br/><br/>
+<a href="../animated/qo1zd98o0ghb1.mp4"><img alt="qo1zd98o0ghb1" src="../public/thumbs/76.webp" loading="lazy"><br/><sub>▶ video</sub></a><br/><br/>
 
 [Browse](../animated/README.md)
 
-## mountain
+## anime
 
-<a href="../mountain/a_person_on_a_cliff.jpg"><img alt="a_person_on_a_cliff" src="../mountain/a_person_on_a_cliff.jpg" loading="lazy"></a><br/><br/>
+<a href="../anime/a_woman_in_a_red_dress_sitting_in_front_of_a_gas_station.jpg"><img alt="a_woman_in_a_red_dress_sitting_in_front_of_a_gas_station" src="../anime/a_woman_in_a_red_dress_sitting_in_front_of_a_gas_station.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../mountain/a_snowy_mountain_tops_with_blue_sky.jpg"><img alt="a_snowy_mountain_tops_with_blue_sky" src="../mountain/a_snowy_mountain_tops_with_blue_sky.jpg" loading="lazy"></a><br/><br/>
+<a href="../anime/a_cartoon_of_a_woman_with_pink_hair.jpg"><img alt="a_cartoon_of_a_woman_with_pink_hair" src="../anime/a_cartoon_of_a_woman_with_pink_hair.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../mountain/README.md)
+[Browse](../anime/README.md)
 
-## halloween
+## apeiros
 
-<a href="../halloween/a_person_holding_a_skull_and_pumpkins.jpg"><img alt="a_person_holding_a_skull_and_pumpkins" src="../halloween/a_person_holding_a_skull_and_pumpkins.jpg" loading="lazy"></a><br/><br/>
+<a href="../apeiros/a_city_with_tall_buildings_in_the_fog_01.png"><img alt="a_city_with_tall_buildings_in_the_fog_01" src="../apeiros/a_city_with_tall_buildings_in_the_fog_01.png" loading="lazy"></a><br/><br/>
 
-<a href="../halloween/a_group_of_pumpkins_on_a_black_surface.jpg"><img alt="a_group_of_pumpkins_on_a_black_surface" src="../halloween/a_group_of_pumpkins_on_a_black_surface.jpg" loading="lazy"></a><br/><br/>
+<a href="../apeiros/a_foggy_forest_with_trees_01.png"><img alt="a_foggy_forest_with_trees_01" src="../apeiros/a_foggy_forest_with_trees_01.png" loading="lazy"></a><br/><br/>
 
-[Browse](../halloween/README.md)
+[Browse](../apeiros/README.md)
 
-## flowers
+## apocalypse
 
-<a href="../flowers/a_close_up_of_a_tree_branch_with_white_flowers.jpg"><img alt="a_close_up_of_a_tree_branch_with_white_flowers" src="../flowers/a_close_up_of_a_tree_branch_with_white_flowers.jpg" loading="lazy"></a><br/><br/>
+<a href="../apocalypse/a_car_with_a_can_and_a_can_in_the_desert.jpg"><img alt="a_car_with_a_can_and_a_can_in_the_desert" src="../apocalypse/a_car_with_a_can_and_a_can_in_the_desert.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../flowers/a_white_flower_on_a_plant_01.jpg"><img alt="a_white_flower_on_a_plant_01" src="../flowers/a_white_flower_on_a_plant_01.jpg" loading="lazy"></a><br/><br/>
+<a href="../apocalypse/a_car_parked_in_a_dark_alley.jpg"><img alt="a_car_parked_in_a_dark_alley" src="../apocalypse/a_car_parked_in_a_dark_alley.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../flowers/README.md)
+[Browse](../apocalypse/README.md)
 
-## dreamcore
+## architecture
 
-<a href="../dreamcore/a_dark_room_with_a_large_window.jpg"><img alt="a_dark_room_with_a_large_window" src="../dreamcore/a_dark_room_with_a_large_window.jpg" loading="lazy"></a><br/><br/>
+<a href="../architecture/a_large_building_with_many_windows.jpg"><img alt="a_large_building_with_many_windows" src="../architecture/a_large_building_with_many_windows.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../dreamcore/a_path_in_a_forest.jpg"><img alt="a_path_in_a_forest" src="../dreamcore/a_path_in_a_forest.jpg" loading="lazy"></a><br/><br/>
+<a href="../architecture/a_city_with_trees_and_water.jpg"><img alt="a_city_with_trees_and_water" src="../architecture/a_city_with_trees_and_water.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../dreamcore/README.md)
-
-## calm
-
-<a href="../calm/a_metal_staircase_with_a_railing.jpg"><img alt="a_metal_staircase_with_a_railing" src="../calm/a_metal_staircase_with_a_railing.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../calm/a_rock_formation_with_a_hole_in_the_middle.jpg"><img alt="a_rock_formation_with_a_hole_in_the_middle" src="../calm/a_rock_formation_with_a_hole_in_the_middle.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../calm/README.md)
-
-## wave
-
-<a href="../wave/a_sunset_over_a_body_of_water_with_Marfa_lights_in_the_background.png"><img alt="a_sunset_over_a_body_of_water_with_Marfa_lights_in_the_background" src="../wave/a_sunset_over_a_body_of_water_with_Marfa_lights_in_the_background.png" loading="lazy"></a><br/><br/>
-
-<a href="../wave/a_plant_in_front_of_a_window.png"><img alt="a_plant_in_front_of_a_window" src="../wave/a_plant_in_front_of_a_window.png" loading="lazy"></a><br/><br/>
-
-[Browse](../wave/README.md)
-
-## fauna
-
-<a href="../fauna/a_black_and_white_drawing_of_a_horse.png"><img alt="a_black_and_white_drawing_of_a_horse" src="../fauna/a_black_and_white_drawing_of_a_horse.png" loading="lazy"></a><br/><br/>
-
-<a href="../fauna/a_cartoon_of_a_deer_with_a_bunch_of_worms.png"><img alt="a_cartoon_of_a_deer_with_a_bunch_of_worms" src="../fauna/a_cartoon_of_a_deer_with_a_bunch_of_worms.png" loading="lazy"></a><br/><br/>
-
-[Browse](../fauna/README.md)
-
-## gruvbox
-
-<a href="../gruvbox/a_street_with_buildings_and_trees.png"><img alt="a_street_with_buildings_and_trees" src="../gruvbox/a_street_with_buildings_and_trees.png" loading="lazy"></a><br/><br/>
-
-<a href="../gruvbox/a_cartoon_of_a_man_standing_in_space.png"><img alt="a_cartoon_of_a_man_standing_in_space" src="../gruvbox/a_cartoon_of_a_man_standing_in_space.png" loading="lazy"></a><br/><br/>
-
-[Browse](../gruvbox/README.md)
-
-## interior
-
-<a href="../interior/a_green_plant_in_a_pot.jpg"><img alt="a_green_plant_in_a_pot" src="../interior/a_green_plant_in_a_pot.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../interior/a_room_with_a_wooden_cabinet_and_a_picture_frame.jpg"><img alt="a_room_with_a_wooden_cabinet_and_a_picture_frame" src="../interior/a_room_with_a_wooden_cabinet_and_a_picture_frame.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../interior/README.md)
-
-## centered
-
-<a href="../centered/a_drawing_of_a_person_with_wings.jpg"><img alt="a_drawing_of_a_person_with_wings" src="../centered/a_drawing_of_a_person_with_wings.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../centered/a_woman_with_dark_hair.jpg"><img alt="a_woman_with_dark_hair" src="../centered/a_woman_with_dark_hair.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../centered/README.md)
-
-## outrun
-
-<a href="../outrun/a_astronaut_walking_through_a_doorway.jpg"><img alt="a_astronaut_walking_through_a_doorway" src="../outrun/a_astronaut_walking_through_a_doorway.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../outrun/a_group_of_palm_trees.jpg"><img alt="a_group_of_palm_trees" src="../outrun/a_group_of_palm_trees.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../outrun/README.md)
-
-## evangelion
-
-<a href="../evangelion/a_yellow_and_black_logo.png"><img alt="a_yellow_and_black_logo" src="../evangelion/a_yellow_and_black_logo.png" loading="lazy"></a><br/><br/>
-
-<a href="../evangelion/a_blue_diamond_shaped_object_with_a_red_string.jpg"><img alt="a_blue_diamond_shaped_object_with_a_red_string" src="../evangelion/a_blue_diamond_shaped_object_with_a_red_string.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../evangelion/README.md)
+[Browse](../architecture/README.md)
 
 ## basalt
 
 <a href="../basalt/a_waterfall_in_the_snow.jpg"><img alt="a_waterfall_in_the_snow" src="../basalt/a_waterfall_in_the_snow.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../basalt/a_cave_in_a_rocky_area.jpg"><img alt="a_cave_in_a_rocky_area" src="../basalt/a_cave_in_a_rocky_area.jpg" loading="lazy"></a><br/><br/>
+<a href="../basalt/a_rock_arch_over_water.jpg"><img alt="a_rock_arch_over_water" src="../basalt/a_rock_arch_over_water.jpg" loading="lazy"></a><br/><br/>
 
 [Browse](../basalt/README.md)
 
-## apocalypse
+## boccha
 
-<a href="../apocalypse/a_car_parked_in_a_dark_alley.jpg"><img alt="a_car_parked_in_a_dark_alley" src="../apocalypse/a_car_parked_in_a_dark_alley.jpg" loading="lazy"></a><br/><br/>
+<a href="../boccha/cartoon_of_girls_and_cats.jpg"><img alt="cartoon_of_girls_and_cats" src="../boccha/cartoon_of_girls_and_cats.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../apocalypse/a_car_with_a_can_and_a_can_in_the_desert.jpg"><img alt="a_car_with_a_can_and_a_can_in_the_desert" src="../apocalypse/a_car_with_a_can_and_a_can_in_the_desert.jpg" loading="lazy"></a><br/><br/>
+[Browse](../boccha/README.md)
 
-[Browse](../apocalypse/README.md)
+## calm
 
-## paper
+<a href="../calm/a_rocky_landscape_with_trees_and_water_in_the_background.jpg"><img alt="a_rocky_landscape_with_trees_and_water_in_the_background" src="../calm/a_rocky_landscape_with_trees_and_water_in_the_background.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../paper/a_pattern_of_flowers_and_leaves_01.jpg"><img alt="a_pattern_of_flowers_and_leaves_01" src="../paper/a_pattern_of_flowers_and_leaves_01.jpg" loading="lazy"></a><br/><br/>
+<a href="../calm/a_group_of_wooden_posts_in_water.jpg"><img alt="a_group_of_wooden_posts_in_water" src="../calm/a_group_of_wooden_posts_in_water.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../paper/a_pattern_of_leaves_and_flowers.jpg"><img alt="a_pattern_of_leaves_and_flowers" src="../paper/a_pattern_of_leaves_and_flowers.jpg" loading="lazy"></a><br/><br/>
+[Browse](../calm/README.md)
 
-[Browse](../paper/README.md)
+## centered
 
-## poly
+<a href="../centered/a_cat_with_eyes_wide_open.jpg"><img alt="a_cat_with_eyes_wide_open" src="../centered/a_cat_with_eyes_wide_open.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../poly/a_cartoon_of_a_room_with_people_and_a_black_background.png"><img alt="a_cartoon_of_a_room_with_people_and_a_black_background" src="../poly/a_cartoon_of_a_room_with_people_and_a_black_background.png" loading="lazy"></a><br/><br/>
+<a href="../centered/a_black_background_with_white_text.jpg"><img alt="a_black_background_with_white_text" src="../centered/a_black_background_with_white_text.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../poly/a_green_mountains_with_pink_and_blue_sky.jpg"><img alt="a_green_mountains_with_pink_and_blue_sky" src="../poly/a_green_mountains_with_pink_and_blue_sky.jpg" loading="lazy"></a><br/><br/>
+[Browse](../centered/README.md)
 
-[Browse](../poly/README.md)
+## cherry
 
-## nord
+<a href="../cherry/a_close_up_of_a_tree_branch_with_pink_flowers.jpg"><img alt="a_close_up_of_a_tree_branch_with_pink_flowers" src="../cherry/a_close_up_of_a_tree_branch_with_pink_flowers.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../nord/a_cartoon_of_a_man_wearing_a_mask.png"><img alt="a_cartoon_of_a_man_wearing_a_mask" src="../nord/a_cartoon_of_a_man_wearing_a_mask.png" loading="lazy"></a><br/><br/>
+<a href="../cherry/a_branch_with_pink_flowers_02.jpg"><img alt="a_branch_with_pink_flowers_02" src="../cherry/a_branch_with_pink_flowers_02.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../nord/a_mountain_range_with_snow_on_top.jpg"><img alt="a_mountain_range_with_snow_on_top" src="../nord/a_mountain_range_with_snow_on_top.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../nord/README.md)
-
-## manga
-
-<a href="../manga/a_black_and_white_image_of_a_woman_with_long_hair.jpeg"><img alt="a_black_and_white_image_of_a_woman_with_long_hair" src="../manga/a_black_and_white_image_of_a_woman_with_long_hair.jpeg" loading="lazy"></a><br/><br/>
-
-<a href="../manga/a_man_in_a_cape_sitting_on_a_boat.jpeg"><img alt="a_man_in_a_cape_sitting_on_a_boat" src="../manga/a_man_in_a_cape_sitting_on_a_boat.jpeg" loading="lazy"></a><br/><br/>
-
-[Browse](../manga/README.md)
-
-## m-26.jp
-
-<a href="../m-26.jp/a_bird_flying_over_a_beach.jpg"><img alt="a_bird_flying_over_a_beach" src="../m-26.jp/a_bird_flying_over_a_beach.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../m-26.jp/a_building_and_trees_at_night.jpg"><img alt="a_building_and_trees_at_night" src="../m-26.jp/a_building_and_trees_at_night.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../m-26.jp/README.md)
-
-## solarized
-
-<a href="../solarized/a_blue_dragon_with_a_banner.jpg"><img alt="a_blue_dragon_with_a_banner" src="../solarized/a_blue_dragon_with_a_banner.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../solarized/a_chain_from_a_ceiling.jpg"><img alt="a_chain_from_a_ceiling" src="../solarized/a_chain_from_a_ceiling.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../solarized/README.md)
-
-## monochrome
-
-<a href="../monochrome/a_card_on_a_black_surface.jpg"><img alt="a_card_on_a_black_surface" src="../monochrome/a_card_on_a_black_surface.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../monochrome/looking_up_view_of_tall_buildings.jpg"><img alt="looking_up_view_of_tall_buildings" src="../monochrome/looking_up_view_of_tall_buildings.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../monochrome/README.md)
-
-## lib
-
-<a href="../lib/providers.ts"><img alt="providers" src="../lib/providers.ts" loading="lazy"></a><br/><br/>
-
-<a href="../lib/media.ts"><img alt="media" src="../lib/media.ts" loading="lazy"></a><br/><br/>
-
-[Browse](../lib/README.md)
-
-## girl
-
-<a href="../girl/a_woman_looking_at_the_sky.jpg"><img alt="a_woman_looking_at_the_sky" src="../girl/a_woman_looking_at_the_sky.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../girl/a_woman_standing_on_a_mountain.jpg"><img alt="a_woman_standing_on_a_mountain" src="../girl/a_woman_standing_on_a_mountain.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../girl/README.md)
+[Browse](../cherry/README.md)
 
 ## chillop
 
-<a href="../chillop/a_cartoon_of_a_space_ship_and_a_man_standing_on_a_rocky_surface.jpg"><img alt="a_cartoon_of_a_space_ship_and_a_man_standing_on_a_rocky_surface" src="../chillop/a_cartoon_of_a_space_ship_and_a_man_standing_on_a_rocky_surface.jpg" loading="lazy"></a><br/><br/>
-
 <a href="../chillop/a_cartoon_of_a_rabbit_and_a_baby_rabbit.png"><img alt="a_cartoon_of_a_rabbit_and_a_baby_rabbit" src="../chillop/a_cartoon_of_a_rabbit_and_a_baby_rabbit.png" loading="lazy"></a><br/><br/>
+
+<a href="../chillop/b910o5hgqe791.webp"><img alt="b910o5hgqe791" src="../chillop/b910o5hgqe791.webp" loading="lazy"></a><br/><br/>
 
 [Browse](../chillop/README.md)
 
-## retro
+## cold
 
-<a href="../retro/a_white_pyramids_on_a_black_background.jpg"><img alt="a_white_pyramids_on_a_black_background" src="../retro/a_white_pyramids_on_a_black_background.jpg" loading="lazy"></a><br/><br/>
+<a href="../cold/a_snow_covered_houses_and_a_street_light.png"><img alt="a_snow_covered_houses_and_a_street_light" src="../cold/a_snow_covered_houses_and_a_street_light.png" loading="lazy"></a><br/><br/>
 
-<a href="../retro/a_logo_with_a_rainbow_colored_design.png"><img alt="a_logo_with_a_rainbow_colored_design" src="../retro/a_logo_with_a_rainbow_colored_design.png" loading="lazy"></a><br/><br/>
+<a href="../cold/a_snowy_mountain_with_clouds_above.jpg"><img alt="a_snowy_mountain_with_clouds_above" src="../cold/a_snowy_mountain_with_clouds_above.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../retro/README.md)
+[Browse](../cold/README.md)
 
-## public
+## decay
 
-<a href="../public/data"><img alt="data" src="../public/data" loading="lazy"></a><br/><br/>
+<a href="../decay/a_plane_on_the_ground_01.jpg"><img alt="a_plane_on_the_ground_01" src="../decay/a_plane_on_the_ground_01.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../public/thumbs"><img alt="thumbs" src="../public/thumbs" loading="lazy"></a><br/><br/>
+<a href="../decay/a_rusty_van_parked_on_the_side_of_a_road.jpg"><img alt="a_rusty_van_parked_on_the_side_of_a_road" src="../decay/a_rusty_van_parked_on_the_side_of_a_road.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../public/README.md)
+[Browse](../decay/README.md)
 
 ## digital
 
-<a href="../digital/4lge2mhk38aa1.webp"><img alt="4lge2mhk38aa1" src="../digital/4lge2mhk38aa1.webp" loading="lazy"></a><br/><br/>
+<a href="../digital/jrvrsi5r38aa1.webp"><img alt="jrvrsi5r38aa1" src="../digital/jrvrsi5r38aa1.webp" loading="lazy"></a><br/><br/>
 
-<a href="../digital/gpbgayv1gch81.webp"><img alt="gpbgayv1gch81" src="../digital/gpbgayv1gch81.webp" loading="lazy"></a><br/><br/>
+<a href="../digital/a_cartoon_of_a_woman_sitting_on_a_plane.png"><img alt="a_cartoon_of_a_woman_sitting_on_a_plane" src="../digital/a_cartoon_of_a_woman_sitting_on_a_plane.png" loading="lazy"></a><br/><br/>
 
 [Browse](../digital/README.md)
 
-## anime
+## dreamcore
 
-<a href="../anime/a_cartoon_of_a_creature.jpg"><img alt="a_cartoon_of_a_creature" src="../anime/a_cartoon_of_a_creature.jpg" loading="lazy"></a><br/><br/>
+<a href="../dreamcore/a_ski_lift_with_a_chair_in_the_air.jpg"><img alt="a_ski_lift_with_a_chair_in_the_air" src="../dreamcore/a_ski_lift_with_a_chair_in_the_air.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../anime/a_group_of_pink_flowers.png"><img alt="a_group_of_pink_flowers" src="../anime/a_group_of_pink_flowers.png" loading="lazy"></a><br/><br/>
+<a href="../dreamcore/a_road_with_trees_on_either_side_of_it.jpg"><img alt="a_road_with_trees_on_either_side_of_it" src="../dreamcore/a_road_with_trees_on_either_side_of_it.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../anime/README.md)
+[Browse](../dreamcore/README.md)
 
-## scripts
+## evangelion
 
-<a href="../scripts/build-small-thumbs.mjs"><img alt="build-small-thumbs" src="../scripts/build-small-thumbs.mjs" loading="lazy"></a><br/><br/>
+<a href="../evangelion/a_drawing_of_a_machine.jpg"><img alt="a_drawing_of_a_machine" src="../evangelion/a_drawing_of_a_machine.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../scripts/build-manifest.mjs"><img alt="build-manifest" src="../scripts/build-manifest.mjs" loading="lazy"></a><br/><br/>
+<a href="../evangelion/a_white_triangle_with_sharp_spikes_on_a_black_background.jpg"><img alt="a_white_triangle_with_sharp_spikes_on_a_black_background" src="../evangelion/a_white_triangle_with_sharp_spikes_on_a_black_background.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../scripts/README.md)
+[Browse](../evangelion/README.md)
 
-## jackb
+## fauna
 
-<a href="../jackb/a_screenshot_of_a_computer.jpg"><img alt="a_screenshot_of_a_computer" src="../jackb/a_screenshot_of_a_computer.jpg" loading="lazy"></a><br/><br/>
+<a href="../fauna/a_cartoon_of_a_red_alien_with_black_eyes_and_long_legs.png"><img alt="a_cartoon_of_a_red_alien_with_black_eyes_and_long_legs" src="../fauna/a_cartoon_of_a_red_alien_with_black_eyes_and_long_legs.png" loading="lazy"></a><br/><br/>
 
-<a href="../jackb/a_screen_shot_of_a_computer_01.jpg"><img alt="a_screen_shot_of_a_computer_01" src="../jackb/a_screen_shot_of_a_computer_01.jpg" loading="lazy"></a><br/><br/>
+<a href="../fauna/a_cartoon_of_a_deer_with_coral_branches.png"><img alt="a_cartoon_of_a_deer_with_coral_branches" src="../fauna/a_cartoon_of_a_deer_with_coral_branches.png" loading="lazy"></a><br/><br/>
 
-[Browse](../jackb/README.md)
+[Browse](../fauna/README.md)
 
-## components
+## flowers
 
-<a href="../components/site"><img alt="site" src="../components/site" loading="lazy"></a><br/><br/>
+<a href="../flowers/a_bouquet_of_flowers_on_a_black_background.jpg"><img alt="a_bouquet_of_flowers_on_a_black_background" src="../flowers/a_bouquet_of_flowers_on_a_black_background.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../components/browse"><img alt="browse" src="../components/browse" loading="lazy"></a><br/><br/>
+<a href="../flowers/a_close_up_of_a_plant_04.jpg"><img alt="a_close_up_of_a_plant_04" src="../flowers/a_close_up_of_a_plant_04.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../components/README.md)
+[Browse](../flowers/README.md)
 
-## abstract
+## fogsmoke
 
-<a href="../abstract/a_white_line_drawing_of_a_group_of_trees.jpg"><img alt="a_white_line_drawing_of_a_group_of_trees" src="../abstract/a_white_line_drawing_of_a_group_of_trees.jpg" loading="lazy"></a><br/><br/>
+<a href="../fogsmoke/fog_in_the_forest_with_trees_and_fog.jpg"><img alt="fog_in_the_forest_with_trees_and_fog" src="../fogsmoke/fog_in_the_forest_with_trees_and_fog.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../abstract/a_skeleton_standing_on_a_pile_of_skulls.png"><img alt="a_skeleton_standing_on_a_pile_of_skulls" src="../abstract/a_skeleton_standing_on_a_pile_of_skulls.png" loading="lazy"></a><br/><br/>
+<a href="../fogsmoke/a_foggy_forest_with_trees.jpg"><img alt="a_foggy_forest_with_trees" src="../fogsmoke/a_foggy_forest_with_trees.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../abstract/README.md)
-
-## cold
-
-<a href="../cold/a_black_sand_beach_with_waves_and_clouds_above.jpg"><img alt="a_black_sand_beach_with_waves_and_clouds_above" src="../cold/a_black_sand_beach_with_waves_and_clouds_above.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../cold/a_mountain_with_snow_and_trees.jpg"><img alt="a_mountain_with_snow_and_trees" src="../cold/a_mountain_with_snow_and_trees.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../cold/README.md)
+[Browse](../fogsmoke/README.md)
 
 ## geometry
 
@@ -368,51 +182,29 @@ Categorized wallpaper showcase. two pictures per category.
 
 [Browse](../geometry/README.md)
 
-## apeiros
+## girl
 
-<a href="../apeiros/a_group_of_tall_buildings_with_clouds_in_the_sky.png"><img alt="a_group_of_tall_buildings_with_clouds_in_the_sky" src="../apeiros/a_group_of_tall_buildings_with_clouds_in_the_sky.png" loading="lazy"></a><br/><br/>
+<a href="../girl/a_woman_lying_on_the_floor_with_her_head_on_a_glass_of_milk.jpg"><img alt="a_woman_lying_on_the_floor_with_her_head_on_a_glass_of_milk" src="../girl/a_woman_lying_on_the_floor_with_her_head_on_a_glass_of_milk.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../apeiros/looking_up_at_a_building.png"><img alt="looking_up_at_a_building" src="../apeiros/looking_up_at_a_building.png" loading="lazy"></a><br/><br/>
+<a href="../girl/a_wooden_walkway_with_benches_and_a_body_of_water.jpg"><img alt="a_wooden_walkway_with_benches_and_a_body_of_water" src="../girl/a_wooden_walkway_with_benches_and_a_body_of_water.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../apeiros/README.md)
+[Browse](../girl/README.md)
 
-## architecture
+## gruvbox
 
-<a href="../architecture/a_close_up_of_a_bridge.jpg"><img alt="a_close_up_of_a_bridge" src="../architecture/a_close_up_of_a_bridge.jpg" loading="lazy"></a><br/><br/>
+<a href="../gruvbox/a_record_player_on_a_table.jpg"><img alt="a_record_player_on_a_table" src="../gruvbox/a_record_player_on_a_table.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../architecture/a_bridge_with_lights_on_it.jpg"><img alt="a_bridge_with_lights_on_it" src="../architecture/a_bridge_with_lights_on_it.jpg" loading="lazy"></a><br/><br/>
+<a href="../gruvbox/a_city_skyline_at_night.jpg"><img alt="a_city_skyline_at_night" src="../gruvbox/a_city_skyline_at_night.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../architecture/README.md)
+[Browse](../gruvbox/README.md)
 
-## boccha
+## halloween
 
-<a href="../boccha/cartoon_of_girls_and_cats.jpg"><img alt="cartoon_of_girls_and_cats" src="../boccha/cartoon_of_girls_and_cats.jpg" loading="lazy"></a><br/><br/>
+<a href="../halloween/a_person_holding_a_skull_and_pumpkins.jpg"><img alt="a_person_holding_a_skull_and_pumpkins" src="../halloween/a_person_holding_a_skull_and_pumpkins.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../boccha/README.md)
+<a href="../halloween/a_group_of_pumpkins_on_a_black_surface.jpg"><img alt="a_group_of_pumpkins_on_a_black_surface" src="../halloween/a_group_of_pumpkins_on_a_black_surface.jpg" loading="lazy"></a><br/><br/>
 
-## stalenhag
-
-<a href="../stalenhag/a_bird_on_a_statue.jpg"><img alt="a_bird_on_a_statue" src="../stalenhag/a_bird_on_a_statue.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../stalenhag/a_snow_covered_road_with_two_large_machines.jpg"><img alt="a_snow_covered_road_with_two_large_machines" src="../stalenhag/a_snow_covered_road_with_two_large_machines.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../stalenhag/README.md)
-
-## unsorted
-
-<a href="../unsorted/a_black_and_white_swirly_pattern.jpg"><img alt="a_black_and_white_swirly_pattern" src="../unsorted/a_black_and_white_swirly_pattern.jpg" loading="lazy"></a><br/><br/>
-
-<a href="../unsorted/two_animals_in_the_snow.jpg"><img alt="two_animals_in_the_snow" src="../unsorted/two_animals_in_the_snow.jpg" loading="lazy"></a><br/><br/>
-
-[Browse](../unsorted/README.md)
-
-## spam
-
-<a href="../spam/a_street_with_signs_and_lights_01.png"><img alt="a_street_with_signs_and_lights_01" src="../spam/a_street_with_signs_and_lights_01.png" loading="lazy"></a><br/><br/>
-
-<a href="../spam/a_street_lights_and_buildings_at_night.png"><img alt="a_street_lights_and_buildings_at_night" src="../spam/a_street_lights_and_buildings_at_night.png" loading="lazy"></a><br/><br/>
-
-[Browse](../spam/README.md)
+[Browse](../halloween/README.md)
 
 ## industrial
 
@@ -420,29 +212,197 @@ Categorized wallpaper showcase. two pictures per category.
 
 [Browse](../industrial/README.md)
 
-## app
+## interior
 
-<a href="../app/icon.svg"><img alt="icon" src="../app/icon.svg" loading="lazy"></a><br/><br/>
+<a href="../interior/a_plant_in_a_pot.jpg"><img alt="a_plant_in_a_pot" src="../interior/a_plant_in_a_pot.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../app/page.tsx"><img alt="page" src="../app/page.tsx" loading="lazy"></a><br/><br/>
+<a href="../interior/a_small_potted_plant_on_a_wood_surface.jpg"><img alt="a_small_potted_plant_on_a_wood_surface" src="../interior/a_small_potted_plant_on_a_wood_surface.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../app/README.md)
+[Browse](../interior/README.md)
 
-## weirdcore
+## jackb
 
-<a href="../weirdcore/a_close_up_of_a_monster's_face.png"><img alt="a_close_up_of_a_monster's_face" src="../weirdcore/a_close_up_of_a_monster's_face.png" loading="lazy"></a><br/><br/>
+<a href="../jackb/a_screen_shot_of_a_computer_01.jpg"><img alt="a_screen_shot_of_a_computer_01" src="../jackb/a_screen_shot_of_a_computer_01.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../weirdcore/a_red_and_blue_image_of_a_woman's_face.png"><img alt="a_red_and_blue_image_of_a_woman's_face" src="../weirdcore/a_red_and_blue_image_of_a_woman's_face.png" loading="lazy"></a><br/><br/>
+<a href="../jackb/a_screenshot_of_a_computer.jpg"><img alt="a_screenshot_of_a_computer" src="../jackb/a_screenshot_of_a_computer.jpg" loading="lazy"></a><br/><br/>
 
-[Browse](../weirdcore/README.md)
+[Browse](../jackb/README.md)
+
+## lightbulb
+
+<a href="../lightbulb/a_tree_with_lights_on_it.jpg"><img alt="a_tree_with_lights_on_it" src="../lightbulb/a_tree_with_lights_on_it.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../lightbulb/a_string_of_lights_on_a_building.jpg"><img alt="a_string_of_lights_on_a_building" src="../lightbulb/a_string_of_lights_on_a_building.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../lightbulb/README.md)
+
+## logo
+
+<a href="../logo/a_colorful_circle_with_lines_in_it.jpg"><img alt="a_colorful_circle_with_lines_in_it" src="../logo/a_colorful_circle_with_lines_in_it.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../logo/a_cartoon_of_a_woman_01.png"><img alt="a_cartoon_of_a_woman_01" src="../logo/a_cartoon_of_a_woman_01.png" loading="lazy"></a><br/><br/>
+
+[Browse](../logo/README.md)
+
+## m-26.jp
+
+<a href="../m-26.jp/a_deck_of_a_ferry.jpg"><img alt="a_deck_of_a_ferry" src="../m-26.jp/a_deck_of_a_ferry.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../m-26.jp/a_ship_on_the_water.jpg"><img alt="a_ship_on_the_water" src="../m-26.jp/a_ship_on_the_water.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../m-26.jp/README.md)
+
+## manga
+
+<a href="../manga/a_black_and_white_illustration_of_a_man_sitting_on_a_rock.jpg"><img alt="a_black_and_white_illustration_of_a_man_sitting_on_a_rock" src="../manga/a_black_and_white_illustration_of_a_man_sitting_on_a_rock.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../manga/a_black_and_white_image_of_a_room.jpeg"><img alt="a_black_and_white_image_of_a_room" src="../manga/a_black_and_white_image_of_a_room.jpeg" loading="lazy"></a><br/><br/>
+
+[Browse](../manga/README.md)
+
+## minimal
+
+<a href="../minimal/a_moon_and_clouds_in_the_sky.jpg"><img alt="a_moon_and_clouds_in_the_sky" src="../minimal/a_moon_and_clouds_in_the_sky.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../minimal/a_group_of_colorful_hearts.png"><img alt="a_group_of_colorful_hearts" src="../minimal/a_group_of_colorful_hearts.png" loading="lazy"></a><br/><br/>
+
+[Browse](../minimal/README.md)
+
+## monochrome
+
+<a href="../monochrome/a_person_standing_on_a_cliff_edge.jpg"><img alt="a_person_standing_on_a_cliff_edge" src="../monochrome/a_person_standing_on_a_cliff_edge.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../monochrome/a_street_lights_at_night.jpg"><img alt="a_street_lights_at_night" src="../monochrome/a_street_lights_at_night.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../monochrome/README.md)
+
+## mountain
+
+<a href="../mountain/a_mountain_range_with_trees_and_a_valley.jpg"><img alt="a_mountain_range_with_trees_and_a_valley" src="../mountain/a_mountain_range_with_trees_and_a_valley.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../mountain/a_mountain_range_with_snow_on_top.jpeg"><img alt="a_mountain_range_with_snow_on_top" src="../mountain/a_mountain_range_with_snow_on_top.jpeg" loading="lazy"></a><br/><br/>
+
+[Browse](../mountain/README.md)
+
+## nature
+
+<a href="../nature/a_house_in_the_woods.png"><img alt="a_house_in_the_woods" src="../nature/a_house_in_the_woods.png" loading="lazy"></a><br/><br/>
+
+<a href="../nature/a_pile_of_rocks.jpg"><img alt="a_pile_of_rocks" src="../nature/a_pile_of_rocks.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../nature/README.md)
+
+## nord
+
+<a href="../nord/a_screenshot_of_a_video_game.png"><img alt="a_screenshot_of_a_video_game" src="../nord/a_screenshot_of_a_video_game.png" loading="lazy"></a><br/><br/>
+
+<a href="../nord/a_drawing_of_a_man_wearing_a_hat.jpg"><img alt="a_drawing_of_a_man_wearing_a_hat" src="../nord/a_drawing_of_a_man_wearing_a_hat.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../nord/README.md)
+
+## outrun
+
+<a href="../outrun/a_city_skyline_with_a_sunset_in_the_background.png"><img alt="a_city_skyline_with_a_sunset_in_the_background" src="../outrun/a_city_skyline_with_a_sunset_in_the_background.png" loading="lazy"></a><br/><br/>
+
+<a href="../outrun/a_group_of_palm_trees.jpg"><img alt="a_group_of_palm_trees" src="../outrun/a_group_of_palm_trees.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../outrun/README.md)
 
 ## painting
 
-<a href="../painting/a_white_helmet_with_a_gun_and_fruit_on_a_table.png"><img alt="a_white_helmet_with_a_gun_and_fruit_on_a_table" src="../painting/a_white_helmet_with_a_gun_and_fruit_on_a_table.png" loading="lazy"></a><br/><br/>
+<a href="../painting/a_painting_of_a_landscape_with_trees_and_houses.jpg"><img alt="a_painting_of_a_landscape_with_trees_and_houses" src="../painting/a_painting_of_a_landscape_with_trees_and_houses.jpg" loading="lazy"></a><br/><br/>
 
-<a href="../painting/a_drawing_of_a_man_and_a_woman_lying_on_a_bed.jpg"><img alt="a_drawing_of_a_man_and_a_woman_lying_on_a_bed" src="../painting/a_drawing_of_a_man_and_a_woman_lying_on_a_bed.jpg" loading="lazy"></a><br/><br/>
+<a href="../painting/a_sculpture_of_a_man_with_a_face_on_his_head.png"><img alt="a_sculpture_of_a_man_with_a_face_on_his_head" src="../painting/a_sculpture_of_a_man_with_a_face_on_his_head.png" loading="lazy"></a><br/><br/>
 
 [Browse](../painting/README.md)
+
+## paper
+
+<a href="../paper/a_pattern_of_leaves_and_flowers.jpg"><img alt="a_pattern_of_leaves_and_flowers" src="../paper/a_pattern_of_leaves_and_flowers.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../paper/a_floral_pattern_of_flowers.png"><img alt="a_floral_pattern_of_flowers" src="../paper/a_floral_pattern_of_flowers.png" loading="lazy"></a><br/><br/>
+
+[Browse](../paper/README.md)
+
+## pixel
+
+<a href="../pixel/a_pixel_art_of_a_building.png"><img alt="a_pixel_art_of_a_building" src="../pixel/a_pixel_art_of_a_building.png" loading="lazy"></a><br/><br/>
+
+<a href="../pixel/a_purple_cube_with_a_black_circle_and_buttons.jpg"><img alt="a_purple_cube_with_a_black_circle_and_buttons" src="../pixel/a_purple_cube_with_a_black_circle_and_buttons.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../pixel/README.md)
+
+## poly
+
+<a href="../poly/a_cartoon_of_a_room_with_people_and_a_black_background.png"><img alt="a_cartoon_of_a_room_with_people_and_a_black_background" src="../poly/a_cartoon_of_a_room_with_people_and_a_black_background.png" loading="lazy"></a><br/><br/>
+
+<a href="../poly/a_small_town_with_many_houses.png"><img alt="a_small_town_with_many_houses" src="../poly/a_small_town_with_many_houses.png" loading="lazy"></a><br/><br/>
+
+[Browse](../poly/README.md)
+
+## radium
+
+<a href="../radium/a_black_background_with_green_and_blue_squares.jpg"><img alt="a_black_background_with_green_and_blue_squares" src="../radium/a_black_background_with_green_and_blue_squares.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../radium/a_black_background_with_white_dots_and_circles.png"><img alt="a_black_background_with_white_dots_and_circles" src="../radium/a_black_background_with_white_dots_and_circles.png" loading="lazy"></a><br/><br/>
+
+[Browse](../radium/README.md)
+
+## retro
+
+<a href="../retro/a_logo_of_a_company.png"><img alt="a_logo_of_a_company" src="../retro/a_logo_of_a_company.png" loading="lazy"></a><br/><br/>
+
+<a href="../retro/a_black_background_with_white_text_and_red_dots.png"><img alt="a_black_background_with_white_text_and_red_dots" src="../retro/a_black_background_with_white_text_and_red_dots.png" loading="lazy"></a><br/><br/>
+
+[Browse](../retro/README.md)
+
+## solarized
+
+<a href="../solarized/a_blue_dragon_with_a_banner.jpg"><img alt="a_blue_dragon_with_a_banner" src="../solarized/a_blue_dragon_with_a_banner.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../solarized/a_large_body_of_water_with_clouds_in_the_sky.jpg"><img alt="a_large_body_of_water_with_clouds_in_the_sky" src="../solarized/a_large_body_of_water_with_clouds_in_the_sky.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../solarized/README.md)
+
+## spam
+
+<a href="../spam/a_pixel_art_of_a_sword_and_whale.png"><img alt="a_pixel_art_of_a_sword_and_whale" src="../spam/a_pixel_art_of_a_sword_and_whale.png" loading="lazy"></a><br/><br/>
+
+<a href="../spam/a_city_with_neon_lights.png"><img alt="a_city_with_neon_lights" src="../spam/a_city_with_neon_lights.png" loading="lazy"></a><br/><br/>
+
+[Browse](../spam/README.md)
+
+## stalenhag
+
+<a href="../stalenhag/a_group_of_people_walking_in_a_field_with_a_round_object_in_the_foreground.jpg"><img alt="a_group_of_people_walking_in_a_field_with_a_round_object_in_the_foreground" src="../stalenhag/a_group_of_people_walking_in_a_field_with_a_round_object_in_the_foreground.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../stalenhag/a_group_of_tall_buildings_with_cartoon_characters_on_them.jpg"><img alt="a_group_of_tall_buildings_with_cartoon_characters_on_them" src="../stalenhag/a_group_of_tall_buildings_with_cartoon_characters_on_them.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../stalenhag/README.md)
+
+## unsorted
+
+<a href="../unsorted/a_cartoon_of_a_machine.jpg"><img alt="a_cartoon_of_a_machine" src="../unsorted/a_cartoon_of_a_machine.jpg" loading="lazy"></a><br/><br/>
+
+<a href="../unsorted/a_house_with_snow_on_the_roof.jpg"><img alt="a_house_with_snow_on_the_roof" src="../unsorted/a_house_with_snow_on_the_roof.jpg" loading="lazy"></a><br/><br/>
+
+[Browse](../unsorted/README.md)
+
+## wave
+
+<a href="../wave/a_sunset_over_a_body_of_water_with_Marfa_lights_in_the_background.png"><img alt="a_sunset_over_a_body_of_water_with_Marfa_lights_in_the_background" src="../wave/a_sunset_over_a_body_of_water_with_Marfa_lights_in_the_background.png" loading="lazy"></a><br/><br/>
+
+<a href="../wave/a_plant_in_front_of_a_window.png"><img alt="a_plant_in_front_of_a_window" src="../wave/a_plant_in_front_of_a_window.png" loading="lazy"></a><br/><br/>
+
+[Browse](../wave/README.md)
+
+## weirdcore
+
+<a href="../weirdcore/a_cat_looking_at_the_camera.png"><img alt="a_cat_looking_at_the_camera" src="../weirdcore/a_cat_looking_at_the_camera.png" loading="lazy"></a><br/><br/>
+
+<a href="../weirdcore/a_close_up_of_a_monster's_face.png"><img alt="a_close_up_of_a_monster's_face" src="../weirdcore/a_close_up_of_a_monster's_face.png" loading="lazy"></a><br/><br/>
+
+[Browse](../weirdcore/README.md)
 
 ## Sources
 

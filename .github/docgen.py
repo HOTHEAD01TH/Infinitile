@@ -12,6 +12,11 @@ from typing import Callable
 # URLs are served as attachments), so video files can never render inline.
 # Render a still thumbnail with a play badge that links to the real file instead.
 VIDEO_SUFFIXES = {".mp4", ".webm", ".mov", ".m4v", ".ogv"}
+# A top-level directory is only a wallpaper collection if it holds media files
+# directly, so code/tooling folders (app, components, lib, public, scripts,
+# node_modules, ...) are never mistaken for collections.
+MEDIA_SUFFIXES = {*VIDEO_SUFFIXES, ".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif", ".bmp"}
+NOT_A_COLLECTION = {"app", "components", "lib", "public", "scripts", "node_modules", "out"}
 THUMB_DATA = Path("public/data/wallpapers.json")
 
 
@@ -47,14 +52,23 @@ def media_embed(picture: Path, base: str) -> str:
     )
 
 
+def is_collection(category: str) -> bool:
+    if category in NOT_A_COLLECTION:
+        return False
+    try:
+        return any(Path(entry).suffix.lower() in MEDIA_SUFFIXES for entry in listdir(category))
+    except OSError:
+        return False
+
+
 def categorical_wallpapers(exclude: str | list[str] = []) -> dict[str, list[Path]]:
     exclude = exclude.split(":") if type(exclude) is str else exclude
     return {
         # exclude categorical README.md
         str(category): [Path(picture) for picture in listdir(category) if picture != "README.md"]
-        # exclude hidden directories and README.md
+        # exclude hidden directories, README.md and non-media folders
         for category in listdir(".")
-        if not category.startswith(".") and not isfile(category) and category not in exclude
+        if not category.startswith(".") and not isfile(category) and category not in exclude and is_collection(category)
     }
 
 
