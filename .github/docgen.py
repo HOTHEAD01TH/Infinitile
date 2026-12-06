@@ -1,18 +1,50 @@
 #!/usr/bin/env python3
 
 from configparser import ConfigParser
-from json import dumps
+from json import dumps, loads
 from os import listdir
-from os.path import isfile
+from os.path import isfile, relpath
 from pathlib import Path
 from random import shuffle
 from typing import Callable
+
+# GitHub strips <video> tags whose src is a repo-relative path (and raw/release
+# URLs are served as attachments), so video files can never render inline.
+# Render a still thumbnail with a play badge that links to the real file instead.
+VIDEO_SUFFIXES = {".mp4", ".webm", ".mov", ".m4v", ".ogv"}
+THUMB_DATA = Path("public/data/wallpapers.json")
 
 
 def get_config(config_path: Path = Path("./.github/config.ini")) -> dict[str, str]:
     parser = ConfigParser()
     parser.read_string(config_path.read_text())
     return dict(parser.defaults())
+
+
+def thumb_index() -> dict[tuple[str, str], str]:
+    """(collection, filename) -> repo-relative thumbnail path, from the manifest."""
+    if not THUMB_DATA.is_file():
+        return {}
+    items = loads(THUMB_DATA.read_text(encoding="utf-8")).get("items", [])
+    return {(item["c"], item["f"]): f"public/thumbs/{item['id']}.webp" for item in items}
+
+
+THUMBS = thumb_index()
+
+
+def media_embed(picture: Path, base: str) -> str:
+    """Anchor + <img> for images, anchor + thumbnail + play badge for videos."""
+    href = relpath(picture.as_posix(), base).replace("\\", "/")
+    if picture.suffix.lower() not in VIDEO_SUFFIXES:
+        return f'<a href="{href}"><img alt="{picture.stem}" src="{href}" loading="lazy"></a>'
+    thumb = THUMBS.get((picture.parent.name, picture.name))
+    if thumb is None:
+        return f'<a href="{href}">▶ {picture.stem} (video)</a>'
+    src = relpath(thumb, base).replace("\\", "/")
+    return (
+        f'<a href="{href}"><img alt="{picture.stem}" src="{src}" loading="lazy">'
+        f"<br/><sub>▶ video</sub></a>"
+    )
 
 
 def categorical_wallpapers(exclude: str | list[str] = []) -> dict[str, list[Path]]:
@@ -64,6 +96,7 @@ def handle_body(_, string: str, config: dict[str, str]) -> str:
         for picture in pictures:
             merged["random"] = str(picture)
             merged["random_stem"] = picture.stem
+            merged["embed"] = media_embed(Path(category) / picture, ".github")
             results.append(string.format(**merged))
         if config["browse"].casefold() == "True".casefold():
             results.append(f"[Browse](../{category}/README.md){spacing}")
@@ -78,6 +111,7 @@ def handle_category(_, string: str, config: dict[str, str]) -> dict[str, str]:
         results[readme] = f"# {category}\n\n"
         for picture in pictures:
             merged = config | {"filepath": str(picture), "filename": picture.stem}
+            merged["embed"] = media_embed(Path(category) / picture, category)
             results[readme] = f"{results[readme]}{string.format(**merged)}{spacing}"
     return results
 # }}}
@@ -93,6 +127,8 @@ if __name__ == "__main__":
     if CONFIG["dry"].casefold() == "True".casefold():
         print(dumps({"full": full_templates, "partial": partial_template})) # use this with jq/fq
     else:
-        Path(".github/README.md").write_text(("\n" * int(CONFIG["spacing"])).join(full_templates))
+        Path(".github/README.md").write_text(
+            ("\n" * int(CONFIG["spacing"])).join(full_templates), encoding="utf-8"
+        )
         for category, readme in partial_template.items():
-            Path(category).write_text(readme)
+            Path(category).write_text(readme, encoding="utf-8")
