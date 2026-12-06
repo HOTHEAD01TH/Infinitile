@@ -4,11 +4,23 @@ import path from "node:path";
 import { Readable } from "node:stream";
 import sharp from "sharp";
 import { MIME, getManifest, resolveFile } from "@/lib/wallpapers";
+import type { Wallpaper } from "@/lib/wallpapers";
+import { REMOTE_MEDIA, originalUrl } from "@/lib/media-base";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const MAX_DIM = 7680;
+
+/** When this host has no originals, send the client to the media host. */
+const serveRemote = (item: Pick<Wallpaper, "c" | "f">) =>
+  new Response(null, {
+    status: 307,
+    headers: {
+      Location: originalUrl(item as Wallpaper),
+      "Cache-Control": "public, max-age=31536000, immutable",
+    },
+  });
 
 function num(v: string | null) {
   const n = Number(v);
@@ -23,6 +35,9 @@ export async function GET(
   const id = Number(rawId);
   const item = getManifest().items.find((i) => i.id === id);
   if (!item) return new Response("Not found", { status: 404 });
+
+  // Serverless hosts do not carry the originals; redirect to the media host.
+  if (REMOTE_MEDIA) return serveRemote(item);
 
   const abs = resolveFile(item);
   if (!abs) return new Response("Not found", { status: 404 });

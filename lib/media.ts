@@ -1,4 +1,5 @@
 import type { Wallpaper } from "./wallpapers";
+import { REMOTE_MEDIA, originalUrl } from "./media-base";
 
 export type { Wallpaper };
 export type { MediaItem } from "./online";
@@ -6,7 +7,12 @@ export type { ProviderMeta } from "./providers";
 
 export const thumb = (id: number) => `/thumbs/${id}.webp`;
 
-export const previewSrc = (id: number, width = 1600) => `/api/img/${id}?w=${width}`;
+export const previewSrc = (id: number, width = 1600) =>
+  // Without the originals on disk the 720px thumbnail is the best preview we can serve.
+  REMOTE_MEDIA ? thumb(id) : `/api/img/${id}?w=${width}`;
+
+/** Full-size source for the lightbox. */
+export const fullOf = (item: Wallpaper) => originalUrl(item);
 
 /** Anything coming from a remote wallpaper API instead of this repo. */
 export const isRemote = (item: Wallpaper) => Boolean((item as { u?: string }).u);
@@ -80,8 +86,10 @@ export function downloadUrl(item: Wallpaper, target: DownloadTarget) {
     return `/api/online/file?${params.toString()}`;
   }
   if (item.t === 1 || !target.w || !target.h) {
-    return `/api/img/${item.id}?download=1`;
+    // Remote media has no server-side resize path, so hand out the original.
+    return REMOTE_MEDIA ? originalUrl(item) : `/api/img/${item.id}?download=1`;
   }
+  if (REMOTE_MEDIA) return originalUrl(item);
   return `/api/img/${item.id}?w=${target.w}&h=${target.h}&fit=cover&format=jpeg&download=1`;
 }
 

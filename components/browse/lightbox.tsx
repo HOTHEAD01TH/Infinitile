@@ -20,6 +20,7 @@ import {
   categoryLabel,
   dims,
   downloadUrl,
+  fullOf,
   humanBytes,
   isRemote,
   previewOf,
@@ -186,7 +187,7 @@ export function WallpaperLightbox({
             {item.t === 1 ? (
               <video
                 key={item.id}
-                src={`/api/img/${item.id}`}
+                src={fullOf(item)}
                 autoPlay
                 loop
                 muted
@@ -312,7 +313,7 @@ export function WallpaperLightbox({
             </button>
 
             <a
-              href={remote ? (item as { u?: string }).u : `/api/img/${item.id}`}
+              href={remote ? (item as { u?: string }).u : fullOf(item)}
               target="_blank"
               rel="noreferrer"
               aria-label="Open the full size file"

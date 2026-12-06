@@ -1,0 +1,49 @@
+name: Function trace size
+
+# Guards the Vercel 5 GB serverless-function limit: /api/img resolves wallpaper
+# paths from process.cwd(), which makes Next.js trace the whole repository
+# (including the ~3 GB media folders) into that function. next.config.mjs
+# excludes them; this job fails if they ever creep back in.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  trace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Check traced payload of the image function
+        run: |
+          node - <<'JS'
+          const fs = require("node:fs");
+          const path = require("node:path");
+          const base = path.join(".next", "server", "app", "api", "img", "[id]");
+          const trace = JSON.parse(fs.readFileSync(path.join(base, "route.js.nft.json"), "utf8"));
+          const rows = trace.files
+            .map((f) => path.join(base, f))
+            .filter((p) => fs.existsSync(p))
+            .map((p) => [fs.statSync(p).size, p]);
+          const total = rows.reduce((sum, [size]) => sum + size, 0);
+          const media = rows.filter(([, p]) => /\.(mp4|webm|mov|m4v|png|jpe?g|webp|gif|avif|bmp)$/i.test(p));
+          const git = rows.filter(([, p]) => p.includes(`${path.sep}.git${path.sep}`));
+          console.log(`traced files: ${rows.length}`);
+          console.log(`payload: ${(total / 1024 / 1024).toFixed(0)} MB`);
+          console.log(`media files: ${media.length}, .git entries: ${git.length}`);
+          for (const [size, p] of rows.sort((a, b) => b[0] - a[0]).slice(0, 5)) {
+            console.log(`  ${(size / 1024 / 1024).toFixed(1)} MB  ${p}`);
+          }
+          const LIMIT_BYTES = 3000 * 1024 * 1024; // stay well under Vercel's 5 GB
+          if (media.length || git.length || total > LIMIT_BYTES) {
+            console.error("::error::Wallpaper media or .git leaked into the serverless function");
+            process.exit(1);
+          }
+          JS
